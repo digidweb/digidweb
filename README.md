@@ -153,7 +153,7 @@ REST API for managing geographic concentration risk in loan portfolios. Designed
 ## 🚀 Above and Beyond
 
 - 🌎 Open to **full stack junior/entry-level roles** (Rails, React, or Hotwire) — remote or Rio de Janeiro;
-- 🌱 Currently learning Spec-Driven Design;
+- 🌱 Currently learning Spec-Driven Design and automation with AI;
 - 👯 Open to collaborating on Ruby on Rails Libre/Open Source projects;
 - 💬 Ask me about Rails, WordPress, or building an EdTech company from scratch.
   
